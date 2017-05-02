@@ -18,7 +18,9 @@ Ex Sartagine literally means : out of / from the frying pan
 - can only be placed on top of a furnace   
   
 ## Future Plans  
-I'm planning on adding a pot especially for smelting ores in the same fashion as the frying pan, and maybe a cooking pot with addition of boiled eggs / boiled potatoes / more soup.  
+I'm planning on adding ~~a pot especially for smelting ores the same fashion as the frying pan~~, and maybe a cooking pot with addition of boiled eggs / boiled potatoes / more soup.  
   
+## The Future is now ! 
+[Smelter](https://github.com/ArtixAllMighty/ExSartagine/wiki/Smelter)
 # Crafting Recipe
 ![](http://i.imgur.com/XyjzZls.png)
