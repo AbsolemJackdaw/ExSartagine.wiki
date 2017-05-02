@@ -1,3 +1,3 @@
-Home
+[Home](https://github.com/ArtixAllMighty/ExSartagine/wiki)
 
-Smelter
+[Smelter](https://github.com/ArtixAllMighty/ExSartagine/wiki/Smelter)
