@@ -23,6 +23,7 @@ I'm planning on adding ~~a pot especially for smelting ores the same fashion as 
 ## The Future is now ! 
 [Smelter](https://github.com/ArtixAllMighty/ExSartagine/wiki/Smelter)  
 [Cooking Pot](https://github.com/ArtixAllMighty/ExSartagine/wiki/Cooking-Pot)  
+[Cooking Range](https://github.com/ArtixAllMighty/ExSartagine/wiki/Cooking-Range)  
 
 # Crafting Recipe
 ![](http://i.imgur.com/XyjzZls.png)
