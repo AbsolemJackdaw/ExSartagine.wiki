@@ -63,7 +63,7 @@ Curd is made resource intenser to encourage the use of cheese from other mods
 ![](http://i.imgur.com/3nw0J3Q.png)
 
 * **Plain Pizza** can also be made with 2x **Tomatoes** instead of Beetroot **IF YOU HAPPEN TO HAVE A MOD THAT ADDS TOMATOES** 
-Proof here > [Code Proof for compatibility with Tomatoes](https://github.com/ArtixAllMighty/ExSartagine/blob/master/subaraki/exsartagine/recipe/Recipes.java#L94-L106)  
+Proof here > [Code Proof for compatibility with Tomatoes](https://github.com/ArtixAllMighty/ExSartagine/blob/master/src/main/resources/assets/exsartagine/recipes/pizza/pizza_plain_tomato_a.json#L10-L15)  
 
 * You can then Sprinkle any old favourite ingredient on the pizza to get either one of these combinations ! 
   * Red Meats : **Meat Pizza**   
