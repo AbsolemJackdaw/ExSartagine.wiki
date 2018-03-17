@@ -22,4 +22,4 @@ More info on pots and pans :
 [Smelter](https://github.com/ArtixAllMighty/ExSartagine/wiki/Smelter)  
 [Cooking Range](https://github.com/ArtixAllMighty/ExSartagine/wiki/Cooking-Range)  
 [Food](https://github.com/ArtixAllMighty/ExSartagine/wiki/Food)  
-[Utility (crafttweaker and oredict)]()
+[Utility (crafttweaker and oredict)](https://github.com/ArtixAllMighty/ExSartagine/wiki/Utility)
