@@ -21,7 +21,7 @@ Beetroot Seeds
 Dry Noodles  
 Any raw noodle dish  
 
-The Cooking pot supports CraftTweaker ! ()[https://github.com/ArtixAllMighty/ExSartagine/wiki/Utility]
+The Cooking pot supports CraftTweaker ! Check out (Utility)[https://github.com/ArtixAllMighty/ExSartagine/wiki/Utility]
 
 ## Pretty Pictures  
 ![](http://i.imgur.com/FGfSB8r.png)  
