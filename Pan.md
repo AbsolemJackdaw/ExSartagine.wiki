@@ -1,9 +1,4 @@
 ![](http://i.imgur.com/Sup0AA1.png)
-
-# Ex Sartagine  
-  
-Ex Sartagine is a mod about a Frying Pan.   
-Ex Sartagine literally means : out of / from the frying pan  
   
 ## What advantages it brings :   
 - No need for coal
