@@ -32,6 +32,8 @@ The [Cooking Pot](https://github.com/ArtixAllMighty/ExSartagine/wiki/Cooking-Pot
 * Boiling [BeetRoot Seeds](http://minecraft.gamepedia.com/Beetroot_Seeds) will give you **Cooked Beans**
 * Boiling [Potatoes](http://minecraft.gamepedia.com/Potato) will give you **Cooked Potatoes** !
 * Boiling [Stone](http://minecraft.gamepedia.com/Stone) will yield in a little bit of **Salt**. Not all stones contain salt !! You got approximately 1 chance in 5 that stone contains a bit of salt.  
+* In order to make Spaghetti (see recipe bellow for raw spaghetti), boil it in the cooking pot !  
+* Raw Noodles (see recipe bellow) need to be boiled to be eaten.  
 
 ### Dough Basics
 * **Flour** can be made from one [Wheat](http://minecraft.gamepedia.com/Wheat)  
@@ -48,7 +50,7 @@ The [Cooking Pot](https://github.com/ArtixAllMighty/ExSartagine/wiki/Cooking-Pot
 ![](http://i.imgur.com/VgQQPPL.png)  
 
 * **Dry Noodles** can be made by adding an Egg to **Dough**  
-![](https://i.imgur.com/RXShVyG.png)  
+![](https://i.imgur.com/EeZCEcd.png)  
 
 ### Bread
 * **Meat Bread** can be made with any Meat and 3x **Bread Dough**  
@@ -78,4 +80,33 @@ Proof here > [Code Proof for compatibility with Tomatoes](https://github.com/Art
   * Edible Fish : **Fish Pizza**  
   * any Fruit Crop : **Sweet Pizza**  
 Here are some 'vanilla' examples   
-![](http://i.imgur.com/wzw45wK.png)
+![](http://i.imgur.com/wzw45wK.png)  
+
+### Noodles / Spaghetti 
+
+Both Noodles and Spaghetti have the same base : Stringed Dough, or Dry Noodles for short. (check Dough Section for recipe)    
+Dry noodles in a bowl will give you Spaghetti base   
+![](https://i.imgur.com/5Bu1q0L.png)   
+  
+
+If you want to make noodles, just cram some raw meat and veggies in there too !  
+2x Vegetables - Veggie Noodles  
+1x Vegetable + 1x Red Meat - Meat Noodles  
+1x Vegetable + 1x Chicken - Chicken Noodles   
+1x Vegetable + 1x Fish - Fish Noodles    
+![](https://i.imgur.com/BZQhIh0.png)  
+  
+Make sure to boil your noodle dish before eating it !!   
+in 1.13, Kelp is planned to be added to recipes. Stay Tuned !  
+  
+**Back to Spaghetti !**  
+Once you have boiled your spaghetti base, 
+You can add Beet roots for sauce, or Tomatoes, if you have mods available with those.   
+![](https://i.imgur.com/Dq8qNAp.png)  
+
+Add meat or Curd (cheese if available) to finish of your spaghetti !  
+![](https://i.imgur.com/4sFEXaj.png)  
+![](https://i.imgur.com/fbtWfnp.png)  
+
+All cooked forms of spaghetti can be eaten.
+ 
