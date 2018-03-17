@@ -18,7 +18,10 @@
 Eggs  
 Beetroot Seeds  
 (raw) potatoes  
+Dry Noodles  
+Any raw noodle dish  
 
+The Cooking pot supports CraftTweaker ! ()[https://github.com/ArtixAllMighty/ExSartagine/wiki/Utility]
 
 ## Pretty Pictures  
 ![](http://i.imgur.com/FGfSB8r.png)  
