@@ -16,14 +16,6 @@ Ex Sartagine literally means : out of / from the frying pan
 - Needs to be mined with a pickaxe
 - can only cook food
 - can only be placed on top of a furnace   
-  
-## Future Plans  
-I'm planning on adding ~~a pot especially for smelting ores the same fashion as the frying pan~~, and maybe a cooking pot with addition of boiled eggs / boiled potatoes / more soup.  
-  
-## The Future is now ! 
-[Smelter](https://github.com/ArtixAllMighty/ExSartagine/wiki/Smelter)  
-[Cooking Pot](https://github.com/ArtixAllMighty/ExSartagine/wiki/Cooking-Pot)  
-[Cooking Range](https://github.com/ArtixAllMighty/ExSartagine/wiki/Cooking-Range)  
 
 # Crafting Recipe
 ![](http://i.imgur.com/XyjzZls.png)
