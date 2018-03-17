@@ -5,6 +5,10 @@ ExSartagine adds a small array of foods, useable by any other food mod (normally
 ## What foods are added ? 
 * Pizza (fish, chicken, meat, sweet)  
 ![](http://i.imgur.com/Z7y4w8B.png)  
+* Pasta (plain, sauced, bolognaise, cheese, veggie)  
+![](https://i.imgur.com/1udfJ5P.png)  
+* Noodles (chicken, red meat, fish, veggie)   
+![](https://i.imgur.com/DOxvkFV.png)  
 * Breads (veggie, meat, fine)  
 ![](http://i.imgur.com/mqu9s5L.png)  
 * Cooked Potato  
@@ -15,8 +19,8 @@ ExSartagine adds a small array of foods, useable by any other food mod (normally
 ![](http://i.imgur.com/wcffEje.png)  
 
 And some crafting items ...  
-Flour, Yeast, Salt, Dough, Pizza Dough, Bread Dough, Curd  
-![](http://i.imgur.com/WI1px5Z.png)
+Flour, Yeast, Salt, Dough, Pizza Dough, Bread Dough, Curd, Dry Noodles  
+![](https://i.imgur.com/L0Y3Zl8.png)
 
 
 ## The How-To for these Foods
@@ -27,7 +31,7 @@ The [Cooking Pot](https://github.com/ArtixAllMighty/ExSartagine/wiki/Cooking-Pot
 * Boiling [Eggs](http://minecraft.gamepedia.com/Egg) will give **Boiled Eggs**
 * Boiling [BeetRoot Seeds](http://minecraft.gamepedia.com/Beetroot_Seeds) will give you **Cooked Beans**
 * Boiling [Potatoes](http://minecraft.gamepedia.com/Potato) will give you **Cooked Potatoes** !
-* Boiling [Stone](http://minecraft.gamepedia.com/Stone) will yield in a little bit of **Salt**. Not all stones contain salt !! You got approximately 1 chance in 5 that stone contains a bit of salt.
+* Boiling [Stone](http://minecraft.gamepedia.com/Stone) will yield in a little bit of **Salt**. Not all stones contain salt !! You got approximately 1 chance in 5 that stone contains a bit of salt.  
 
 ### Dough Basics
 * **Flour** can be made from one [Wheat](http://minecraft.gamepedia.com/Wheat)  
@@ -42,6 +46,9 @@ The [Cooking Pot](https://github.com/ArtixAllMighty/ExSartagine/wiki/Cooking-Pot
 
 * **Bread Dough** can be made with Dough, Yeast and Salt  
 ![](http://i.imgur.com/VgQQPPL.png)  
+
+* **Dry Noodles** can be made by adding an Egg to **Dough**  
+![](https://i.imgur.com/RXShVyG.png)  
 
 ### Bread
 * **Meat Bread** can be made with any Meat and 3x **Bread Dough**  
